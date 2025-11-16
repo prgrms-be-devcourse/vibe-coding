@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(test -f:*)",
+      "Bash(npm --version:*)",
+      "Bash(npx supabase init)",
+      "Bash(npx supabase migration new create_initial_tables)",
+      "Bash(npx supabase start)",
+      "Bash(npx shadcn@latest add:*)",
+      "Bash(npx shadcn@latest init)",
+      "Bash(cat:*)",
+      "Bash(npm run dev:*)",
+      "Bash(lsof:*)",
+      "Bash(xargs kill:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
